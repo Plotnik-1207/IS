@@ -4,7 +4,7 @@ void Main()
 {
     var list = new List<Doc>();
 
-    string path = "data.txt";
+    string path = 
 
     if (!File.Exists(path))
     {
