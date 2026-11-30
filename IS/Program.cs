@@ -1,10 +1,10 @@
 ﻿using IS;
 
-void Main()
+static void Main()
 {
     var list = new List<Doc>();
 
-    string path = 
+    string path = "data.txt";
 
     if (!File.Exists(path))
     {
